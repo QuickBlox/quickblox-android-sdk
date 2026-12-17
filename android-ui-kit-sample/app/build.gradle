@@ -9,11 +9,11 @@ android {
 
     defaultConfig {
         applicationId "com.example.android_ui_kit_sample"
-        minSdk 21
-        targetSdk 34
-        compileSdk 34
+        minSdk 23
+        targetSdk 36
+        compileSdk 36
         versionCode 1
-        versionName "1.13.0"
+        versionName "1.14.0"
     }
 
     buildTypes {
@@ -41,11 +41,11 @@ android {
 }
 
 dependencies {
-    implementation "com.quickblox:android-ui-kit:0.10.1"
+    implementation "com.quickblox:android-ui-kit:0.11.0"
 
-    implementation 'com.quickblox:quickblox-android-sdk-messages:4.2.2'
-    implementation 'com.quickblox:quickblox-android-sdk-chat:4.2.2'
-    implementation 'com.quickblox:quickblox-android-sdk-content:4.2.2'
+    implementation 'com.quickblox:quickblox-android-sdk-messages:4.4.1'
+    implementation 'com.quickblox:quickblox-android-sdk-chat:4.4.1'
+    implementation 'com.quickblox:quickblox-android-sdk-content:4.4.1'
 
     implementation 'androidx.core:core-ktx:1.10.1'
     implementation 'androidx.appcompat:appcompat:1.6.1'
